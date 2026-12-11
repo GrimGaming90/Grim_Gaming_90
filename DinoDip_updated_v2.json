@@ -155,7 +155,7 @@
                         "chancetodrop": 0.9
                     },
                     {
-                        "dino": "C/Game/Dragontopia/Dragons/Eclipsar/Qilin/Qilin_Character_BP.Qilin_Character_BP_C",
+                        "dino": "C/Game/Dragontopia/Dinos/Qilin/Qilin_Character_BP.Qilin_Character_BP_C",
                         "chancetodrop": 0.8
                     },
                     {
@@ -232,7 +232,7 @@
                         "chancetodrop": 0.8
                     },
                     {
-                        "dino": "/Game/PrimalEarth/Dinos/Diplocaulus/Diplocaulus_Character_BP.Diplocaulus_Character_BP_C",
+                        "dino": "/Game/Dragontopia/Dragons/Eclipsar/ClassicDragon_Fire_Character_BP/ClassicDragon_Fire_Character_BP.ClassicDragon_Fire_Character_BP_C",
                         "chancetodrop": 0.8
                     },
                     {
@@ -240,7 +240,7 @@
                         "chancetodrop": 0.6
                     },
                     {
-                        "dino": "/Game/PrimalEarth/Dinos/Ptero/Ptero_Character_BP.Ptero_Character_BP_C",
+                        "dino": "/Game/Dragontopia/Dragons/Pyraxus/ClassicDragon_Fire_Character_BP/ClassicDragon_Fire_Character_BP.ClassicDragon_Fire_Character_BP_C",
                         "chancetodrop": 0.5
                     },
                     {
