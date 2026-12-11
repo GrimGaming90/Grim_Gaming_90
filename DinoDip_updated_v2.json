@@ -134,7 +134,7 @@
                         "chancetodrop": 0.9
                     },
                     {
-                        "dino": "/Game/PrimalEarth/Dinos/Pachy/Pachy_Character_BP.Pachy_Character_BP_C",
+                        "dino": "/Game/Dragontopia/Dragons/Eclipsar/Umbra/Umbra_Character_BP.Umbra_Character_BP_C",
                         "chancetodrop": 0.95
                     },
                     {
@@ -155,7 +155,7 @@
                         "chancetodrop": 0.9
                     },
                     {
-                        "dino": "/Game/PrimalEarth/Dinos/Stego/Stego_Character_BP.Stego_Character_BP_C",
+                        "dino": "C/Game/Dragontopia/Dragons/Eclipsar/Qilin/Qilin_Character_BP.Qilin_Character_BP_C",
                         "chancetodrop": 0.8
                     },
                     {
